@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="382" viewBox="0 0 1200 382" role="img" aria-label="Automated tests per project, 748 in total">
+<title>Automated tests per project, 748 in total</title>
+<style>
+.s{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',Menlo,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.up{animation:up .8s ease-out both}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.glow{animation:glow 3s ease-in-out infinite}
+</style>
+<defs><pattern id="qtg" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1E2A4A" stroke-width="1" opacity=".5"/></pattern><radialGradient id="qtr" cx="95%" cy="100%" r="75%"><stop offset="0" stop-color="#34D399" stop-opacity=".18"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient><clipPath id="qtc"><rect width="1200" height="382" rx="18"/></clipPath></defs><rect x=".5" y=".5" width="1199" height="381" rx="18" fill="#0B1020"/><rect width="1200" height="382" rx="18" fill="url(#qtg)"/><rect width="1200" height="382" rx="18" fill="url(#qtr)"/><rect x=".5" y=".5" width="1199" height="381" rx="18" fill="none" stroke="#1E2A4A"/>
+<text x="40" y="52" class="m" font-size="14" font-weight="700" fill="#34D399" text-anchor="start" letter-spacing="2">QUALITY GATE</text>
+<text x="40" y="88" class="s" font-size="26" font-weight="700" fill="#E6EDF3" text-anchor="start" >Every project ships with automated tests</text>
+<text x="1160" y="88" class="m" font-size="16" font-weight="700" fill="#FBBF24" text-anchor="end" >748 tests &amp; checks across 5 projects</text>
+<text x="40" y="145" class="s" font-size="17" font-weight="600" fill="#E6EDF3" text-anchor="start" >Gupt</text>
+<rect x="260" y="132" width="470" height="16" rx="8" fill="#1E2A4A" opacity=".55"/>
+<rect class="grow" style="animation-delay:0.2s" x="260" y="132" width="399.9" height="16" rx="8.0" fill="#22D3EE" opacity="1.0"/>
+<rect class="grow" style="animation-delay:0.50s" x="659.9" y="132" width="70.1" height="16" rx="8" fill="#34D399"/>
+<text x="744.0000000000001" y="146" class="s" font-size="17" font-weight="700" fill="#E6EDF3" text-anchor="start" >234 + 41 e2e</text>
+<text x="1160" y="145" class="m" font-size="14" font-weight="400" fill="#9AA8C2" text-anchor="end" >~97% line coverage</text>
+<text x="40" y="187" class="s" font-size="17" font-weight="600" fill="#E6EDF3" text-anchor="start" >Satark AI</text>
+<rect x="260" y="174" width="470" height="16" rx="8" fill="#1E2A4A" opacity=".55"/>
+<rect class="grow" style="animation-delay:0.32s" x="260" y="174" width="355.5" height="16" rx="8.0" fill="#22D3EE" opacity="1.0"/>
+<text x="629.4909090909091" y="188" class="s" font-size="17" font-weight="700" fill="#E6EDF3" text-anchor="start" >208</text>
+<text x="1160" y="187" class="m" font-size="14" font-weight="400" fill="#9AA8C2" text-anchor="end" >~82% coverage · CI · Docker</text>
+<text x="40" y="229" class="s" font-size="17" font-weight="600" fill="#E6EDF3" text-anchor="start" >ResearchLens AI</text>
+<rect x="260" y="216" width="470" height="16" rx="8" fill="#1E2A4A" opacity=".55"/>
+<rect class="grow" style="animation-delay:0.44s" x="260" y="216" width="270.0" height="16" rx="8.0" fill="#22D3EE" opacity="1.0"/>
+<text x="544.0363636363636" y="230" class="s" font-size="17" font-weight="700" fill="#E6EDF3" text-anchor="start" >158</text>
+<text x="1160" y="229" class="m" font-size="14" font-weight="400" fill="#9AA8C2" text-anchor="end" >REST API · Vitest</text>
+<text x="40" y="271" class="s" font-size="17" font-weight="600" fill="#E6EDF3" text-anchor="start" >HawaSaathi</text>
+<rect x="260" y="258" width="470" height="16" rx="8" fill="#1E2A4A" opacity=".55"/>
+<rect class="grow" style="animation-delay:0.86s" x="260.0" y="258" width="141.9" height="16" rx="8" fill="#34D399"/>
+<text x="415.8545454545455" y="272" class="s" font-size="17" font-weight="700" fill="#E6EDF3" text-anchor="start" >83</text>
+<text x="1160" y="271" class="m" font-size="14" font-weight="400" fill="#9AA8C2" text-anchor="end" >end-to-end checks</text>
+<text x="40" y="313" class="s" font-size="17" font-weight="600" fill="#E6EDF3" text-anchor="start" >Robotics Hybrid RAG</text>
+<rect x="260" y="300" width="470" height="16" rx="8" fill="#1E2A4A" opacity=".55"/>
+<rect class="grow" style="animation-delay:0.6799999999999999s" x="260" y="300" width="41.0" height="16" rx="8.0" fill="#22D3EE" opacity="1.0"/>
+<text x="315.0181818181818" y="314" class="s" font-size="17" font-weight="700" fill="#E6EDF3" text-anchor="start" >24</text>
+<text x="1160" y="313" class="m" font-size="14" font-weight="400" fill="#9AA8C2" text-anchor="end" >pytest · runs in CI</text>
+<rect x="260" y="349" width="12" height="12" rx="3" fill="#22D3EE"/>
+<text x="280" y="360" class="m" font-size="13" font-weight="400" fill="#9AA8C2" text-anchor="start" >unit &amp; integration tests</text>
+<rect x="500" y="349" width="12" height="12" rx="3" fill="#34D399"/>
+<text x="520" y="360" class="m" font-size="13" font-weight="400" fill="#9AA8C2" text-anchor="start" >end-to-end checks</text>
+</svg>

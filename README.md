@@ -1,410 +1,181 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:6d28d9,100:312e81&height=180&section=header&text=PRATIK%20PRAJAPATI&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%"/>
+<a href="https://pratik-prajapati.vercel.app"><img src="assets/hero.svg" width="100%" alt="Pratik Prajapati — AI/ML Engineer · Applied AI · LLMs & RAG · Data Science"/></a>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=AI%2FML+Engineer+in+Progress;Generative+AI+%7C+LLMs+%7C+AI+Agents;Python+%7C+C%2B%2B+%7C+SQL+%7C+JavaScript;Building+Practical+AI-Powered+Applications" alt="Typing SVG"/>
-</a>
+<a href="https://pratik-prajapati.vercel.app"><img src="https://img.shields.io/badge/Portfolio-pratik--prajapati.vercel.app-22D3EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1020" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/pratikprajapati-ai"><img src="https://img.shields.io/badge/LinkedIn-pratikprajapati--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn"/></a>
+<a href="mailto:prajapatipratik547@gmail.com"><img src="https://img.shields.io/badge/Email-prajapatipratik547%40gmail.com-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email"/></a>
 
+<sub><b>Jump to</b> &nbsp;→&nbsp; <a href="#30-second-scan">30-second scan</a> · <a href="#results">Results</a> · <a href="#architecture">Architecture</a> · <a href="#projects">Projects</a> · <a href="#engineering-quality">Quality</a> · <a href="#tech-stack">Tech stack</a> · <a href="#education">Education</a> · <a href="#hackathons--achievements">Hackathons</a></sub>
+
+</div>
+
+## 30-second scan
+
+<table>
+<tr><td><b>Looking for</b></td><td>AI/ML Engineer · Forward Deployed Engineer · Data Science <b>internships</b></td></tr>
+<tr><td><b>What I do</b></td><td>Ship LLM applications end to end: RAG pipelines, tool-calling AI agents, LLM evaluation, APIs, tests and CI/CD</td></tr>
+<tr><td><b>Best proof</b></td><td>Hybrid retrieval (dense + BM25 via Reciprocal Rank Fusion) lifted <b>Hit@5 from 84% to 95%</b> and <b>MRR from 0.695 to 0.804</b>, confirmed with paired bootstrap 95% confidence intervals</td></tr>
+<tr><td><b>Shipped</b></td><td><b>5 deployed products</b> built from loosely defined real-world problems, each with automated tests</td></tr>
+<tr><td><b>Education</b></td><td>B.Tech CSE (AI/DS & ML), NIAT – NxtWave Institute of Advanced Technologies · CGPA <b>8.36/10</b> · 2025–2029</td></tr>
+<tr><td><b>Based in</b></td><td>Pune, India</td></tr>
+</table>
+
+I'm an AI/ML engineering undergraduate who builds LLM systems the way they're built in production: retrieval that is measured, answers that cite their sources (or admit they can't), agents that never guess numbers, and a test suite behind every project.
+
+## Results
+
+<img src="assets/results.svg" width="100%" alt="Evaluation report: Hit@5 rose from 84% to 95% and MRR from 0.695 to 0.804; 0.957 faithfulness and 0.90 answer accuracy with ragas; a 0.13 GB reranker matched the 1 GB default at about 4x lower latency, halving app memory from about 2.2 GB to about 1 GB"/>
+
+## Architecture
+
+<img src="assets/pipeline.svg" width="100%" alt="Robotics Hybrid RAG pipeline: question, dense retrieval (FastEmbed bge-small in Qdrant) and BM25, fused with Reciprocal Rank Fusion, reranked by a cross-encoder, answered by a Groq LLM with the exact page cited, evaluated with ragas"/>
+
+<details>
+<summary><b>Why it's built this way</b> (click to expand)</summary>
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech-CSE%20%7C%20AI%2FDS%20%26%20ML-6D28D9?style=for-the-badge&labelColor=111827"/>
-<img src="https://img.shields.io/badge/CGPA-8.36-7C3AED?style=for-the-badge&labelColor=111827"/>
-<img src="https://img.shields.io/badge/Graduation-2029-4C1D95?style=for-the-badge&labelColor=111827"/>
-<img src="https://img.shields.io/badge/Location-Surat%2C%20India-312E81?style=for-the-badge&labelColor=111827"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/pratik-prajapati-60a253371/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:prajapatipratik547@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/prajapatipratik547-ui">
-<img src="https://img.shields.io/badge/GitHub-Profile-4C1D95?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://portfolio-pratik-projects2.vercel.app">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-View%20My%20Portfolio-6D28D9?style=for-the-badge&labelColor=111827"/>
-</a>
-
-</div>
-
----
-
-## ABOUT
-
-I am a **Computer Science & Engineering student specializing in Artificial Intelligence, Data Science & Machine Learning**, currently pursuing my B.Tech at **NIAT NxtWave Institute of Advanced Technologies**.
-
-My primary focus is becoming a strong **AI/ML Engineer** by combining software engineering fundamentals with modern AI technologies.
-
-I work across:
-
-* **Artificial Intelligence & Machine Learning**
-* **Generative AI & Large Language Models**
-* **AI Agents & RAG fundamentals**
-* **Python, C++ & SQL**
-* **React-based AI applications**
-* **APIs, automation and developer tooling**
-* **Data-driven problem solving**
-
-I enjoy turning real-world problems into practical software products and experimenting with modern AI systems to create useful, user-focused applications.
-
-### Open To
-
-* AI/ML Internships
-* Generative AI Projects
-* AI Engineering Collaborations
-* Hackathons
-* Open Source Contributions
-* Research & Learning Opportunities
-
----
-
-## TECH STACK
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,html,css" />
-</p>
-
-### Backend & Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,mongodb" />
-</p>
-
-### AI / ML & Developer Tooling
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
-
----
-
-## AI / ML EXPERTISE
-
-| Domain             | Proficiency  | Details                                                    |
-| ------------------ | ------------ | ---------------------------------------------------------- |
-| Python             | Intermediate | Programming, automation and AI application development     |
-| Machine Learning   | Foundational | ML concepts, preprocessing, model training and evaluation  |
-| Generative AI      | Intermediate | LLM applications, prompting and AI-powered workflows       |
-| LLMs               | Foundational | Working with model APIs and LLM-powered applications       |
-| Prompt Engineering | Intermediate | Structured prompting and application-focused prompt design |
-| AI Agents          | Foundational | Agent concepts and automated AI workflows                  |
-| RAG                | Foundational | Retrieval-augmented generation concepts and architecture   |
-| SQL                | Intermediate | Querying, data analysis and database fundamentals          |
-| Data Science       | Foundational | Data processing, analysis and visualization                |
-| APIs               | Intermediate | Integrating AI and application APIs                        |
-| React              | Intermediate | Building interactive AI-enabled frontend applications      |
-
----
-
-## FEATURED PROJECTS
-
-<details>
-<summary><b>01 — Election Assistant</b></summary>
-
-### Election Assistant — AI-Powered Election Process Assistant
-
-An AI-powered interactive assistant designed to help users understand the election process, timelines and important steps in an easy-to-follow format.
-
-| Category    | Details                                                                        |
-| ----------- | ------------------------------------------------------------------------------ |
-| Stack       | React, Vite, Google Gemini API, CSS3                                           |
-| Scale       | Interactive AI web application                                                 |
-| Performance | Lightweight frontend architecture                                              |
-| Security    | API key managed through environment configuration                              |
-| Impact      | Makes election information easier to understand and navigate                   |
-| Repository  | [View Repository](https://github.com/prajapatipratik547-ui/election-assistant) |
-
-### Engineering Highlights
-
-* Integrated **Google Gemini API** as the AI intelligence layer.
-* Designed a focused system prompt for election-related conversations.
-* Built a **10-step visual election timeline**.
-* Added an election knowledge quiz with scoring.
-* Implemented **Hindi / English multilingual support**.
-* Added dark/light mode.
-* Added copy-message and clear-chat functionality.
-* Implemented typing animation for a conversational experience.
+- **Dense + BM25, not dense alone.** Datasheets are full of part numbers, register names and units that embeddings blur together. BM25 catches exact terms, dense retrieval catches meaning, and Reciprocal Rank Fusion merges the two rankings without score tuning.
+- **Measured, not eyeballed.** A hand-built 85-question evaluation set, Hit@k and MRR, and paired bootstrap 95% confidence intervals to make sure the gain is real.
+- **Right-sized reranker.** Benchmarked 5 cross-encoders. A 0.13 GB model matched the 1 GB default at ~4x lower latency, cutting app memory from ~2.2 GB to ~1 GB.
+- **Grounded answers.** Every answer cites the exact page, or the assistant says it cannot answer. Judged with ragas using a separate LLM: 0.90 answer accuracy, 0.957 faithfulness.
 
 </details>
 
----
+## Projects
+
+<a href="https://github.com/prajapatipratik547-ui/robotics-rag"><img src="assets/card-robotics-rag.svg" width="100%" alt="Robotics Hybrid RAG"/></a>
+
+<a href="https://github.com/prajapatipratik547-ui/researchlens-ai"><img src="assets/card-researchlens.svg" width="49%" alt="ResearchLens AI"/></a>
+<a href="https://github.com/prajapatipratik547-ui/Satark-ai"><img src="assets/card-satark.svg" width="49%" alt="Satark AI"/></a>
+<a href="https://github.com/prajapatipratik547-ui/hawasaathi"><img src="assets/card-hawasaathi.svg" width="49%" alt="HawaSaathi"/></a>
+<a href="https://github.com/prajapatipratik547-ui/gupt-pii-sanitizer"><img src="assets/card-gupt.svg" width="49%" alt="Gupt"/></a>
+
+<sub>Click a card to open its repository, or expand a project below for details and live links.</sub>
 
 <details>
-<summary><b>02 — AI Tips Auto-Poster</b></summary>
+<summary><b>Robotics Hybrid RAG</b> · hybrid-search RAG over technical documentation</summary>
+<br/>
 
-### AI Tips Auto-Poster — AI Content Automation
+**Tech:** Python, Qdrant, BM25, FastEmbed (bge-small), Cross-Encoder Reranking, ragas, Groq, Streamlit, pytest
 
-An automated workflow designed to generate AI and technology-related content and streamline social-media publishing.
+- Built a RAG assistant over 32 hardware datasheets and ROS 2 Nav2 docs (906 chunks) that cites the exact page per answer or says it cannot.
+- Improved retrieval by fusing dense embeddings with BM25 through Reciprocal Rank Fusion: Hit@5 rose from 84% to 95% and MRR from 0.695 to 0.804 on a hand-built 85-question evaluation set, confirmed with paired bootstrap 95% confidence intervals.
+- Benchmarked 5 cross-encoder rerankers; a 0.13 GB model matched the 1 GB default at ~4x lower latency, halving app memory (~2.2 to ~1 GB).
+- Achieved 0.90 answer accuracy and 0.957 faithfulness with ragas (separate LLM as judge); 24 pytest tests run in CI.
 
-| Category    | Details                                     |
-| ----------- | ------------------------------------------- |
-| Stack       | Generative AI, N8N, APIs                    |
-| Scale       | Automated content workflow                  |
-| Performance | Reduces repetitive manual publishing tasks  |
-| Security    | API-based controlled integrations           |
-| Impact      | Automates content generation and publishing |
-| Repository | [View Repository](https://github.com/prajapatipratik547-ui/ai-tips-auto-poster) |
-
-### Engineering Highlights
-
-* Designed an AI-powered content-generation workflow.
-* Connected AI-generated content with automated publishing.
-* Used **N8N** for workflow orchestration.
-* Integrated APIs into an automated content pipeline.
+[Repository](https://github.com/prajapatipratik547-ui/robotics-rag) · [Streamlit app](https://robotics-rag.streamlit.app/)
 
 </details>
 
----
-
 <details>
-<summary><b>03 — Technical Documentation Generator</b></summary>
+<summary><b>ResearchLens AI</b> · multi-document RAG research platform</summary>
+<br/>
 
-### Technical Documentation Generator — AI Developer Tool
+**Tech:** Google Gemini, BM25 Retrieval, Node.js, Express, React, TypeScript, MongoDB Atlas, Vitest
 
-An AI-agent concept designed to analyze software codebases and generate technical documentation automatically.
+- Built and deployed a full-stack RAG platform answering strictly from uploaded PDF, DOCX and TXT files, citing the exact file and page.
+- Reduced hallucinations with verbatim quote verification, server-side citations, confidence caps and an "insufficient evidence" fallback.
+- Ranked chunks with BM25 under a 60K-character, per-document-capped context budget; surfaces findings, contradictions and gaps.
+- Covered the REST API with 158 Vitest tests; deployed on Vercel, Render and MongoDB Atlas.
 
-| Category    | Details                                                           |
-| ----------- | ----------------------------------------------------------------- |
-| Stack       | LLMs, AI Agents, RAG concepts                                     |
-| Scale       | Developer productivity tool                                       |
-| Performance | Designed to reduce repetitive documentation work                  |
-| Security    | Intended for controlled codebase processing                       |
-| Impact      | Improves consistency and accessibility of technical documentation |
-| Repository  | [View Repository](https://github.com/prajapatipratik547-ui/ai-technical-documentation-generator) |
-
-### Engineering Highlights
-
-* Explores AI agents for codebase understanding.
-* Uses LLM concepts for documentation generation.
-* Designed around source-code and project-structure analysis.
-* Explores RAG-based documentation workflows.
-* Focused on developer productivity.
+[Live demo](https://researchlens-ai-frontend.vercel.app) · [Repository](https://github.com/prajapatipratik547-ui/researchlens-ai)
 
 </details>
 
----
-
 <details>
-<summary><b>04 — ResearchLens AI</b></summary>
+<summary><b>Satark AI</b> · multilingual LLM scam-message detector · PromptWars × Kick To Tech 2026</summary>
+<br/>
 
-### ResearchLens AI — AI Research Intelligence Platform
+**Tech:** Google Gemini 2.5 Flash, TypeScript, React, Express, Zod, Docker
 
-*From scattered sources to evidence-backed insights.* A full-stack hackathon project: upload research documents (PDF, DOCX, TXT), ask questions answered only from those sources, and get cited findings, an evidence matrix, contradictions, research gaps and an exportable research brief.
+- Merged a 31-rule engine (English, Hindi, Hinglish) with Gemini structured JSON into a 0–100 scam-risk score, explained in 8 languages.
+- Hardened against prompt injection (per-request boundaries, schema-only output); masks OTP, Aadhaar, PAN and card numbers before API calls.
+- Shipped with 208 tests (~82% line coverage), CI and Docker; Lighthouse accessibility score of 100.
 
-| Category    | Details                                                                                 |
-| ----------- | --------------------------------------------------------------------------------------- |
-| Stack       | React, TypeScript, Vite, Node.js, Express, MongoDB Atlas, Google Gemini API             |
-| Scale       | Full-stack multi-document RAG web application, deployed on Vercel + Render              |
-| Performance | Parallel AI analysis calls; background document processing                              |
-| Security    | JWT auth, bcrypt, Zod validation, per-user ownership checks; AI key kept server-side only |
-| Impact      | Turns scattered sources into verifiable, cited research insights                        |
-| Live Demo   | [Open App](https://researchlens-ai-frontend.vercel.app)                                 |
-| Repository  | [View Repository](https://github.com/prajapatipratik547-ui/researchlens-ai)             |
-
-### Engineering Highlights
-
-* Built a **RAG pipeline**: text extraction, chunking, retrieval and grounded answers from uploaded sources.
-* Every citation shows the **file name and page**, and quotes are verified word for word against the source.
-* Answers **"Insufficient evidence"** instead of guessing when the sources don't cover a question.
-* One-click analysis: **key findings, themes, contradictions, research gaps** and unanswered questions.
-* **Evidence matrix** checking each central claim against every source.
-* Generates a structured, cited **Markdown research brief**.
-* Confidence scores capped by how many independent sources back a claim.
-* Pluggable AI provider layer: Gemini by default, switchable to Groq or any OpenAI-compatible API.
+[Live demo](https://satark-ai-k8f6.onrender.com) · [Repository](https://github.com/prajapatipratik547-ui/Satark-ai)
 
 </details>
 
----
+<details>
+<summary><b>HawaSaathi</b> · multilingual AI air-quality agent · Code for a Billion 2026</summary>
+<br/>
 
-## EXPERIENCE
+**Tech:** Python, FastAPI, Groq (gpt-oss-120b) Tool Calling, Whisper, Supabase, Telegram Bot API
 
-### AI / ML & Software Development — Project & Hackathon Experience
+- Built a Telegram bot sending personalised daily and spike air-quality alerts; answers in English, Hindi and Marathi by text or voice.
+- Built a 4-tool LLM agent (AQI, forecast, place lookup, profile) that never guesses numbers; rule-based fallback after 15 s or rate limits.
+- Uses the nearest CPCB station within 10 km (reported in the last 4 h), else a labelled satellite estimate; 83 end-to-end checks.
 
-**2025 — Present**
+[Try it](https://hawasaathi.vercel.app) · [Repository](https://github.com/prajapatipratik547-ui/hawasaathi)
 
-Developing practical AI-powered applications while building foundations in software engineering, machine learning and generative AI.
+</details>
 
-* Build AI-enabled applications using modern LLM APIs.
-* Develop frontend interfaces for AI-powered products.
-* Participate in team-based hackathons.
-* Experiment with AI automation and agentic workflows.
-* Work with Git and GitHub-based development workflows.
-* Explore machine learning, LLMs, RAG and AI-agent architectures.
+<details>
+<summary><b>Gupt</b> · private, browser-only PII sanitizer · PromptWars × NIAT Pune</summary>
+<br/>
 
-**Focus:** `AI/ML` `Generative AI` `LLMs` `React` `Python` `APIs` `Automation`
+**Tech:** TypeScript, Vite, Web Workers, Vitest
 
----
+- Redacts Aadhaar, PAN, cards, phones, emails, IPs and API keys fully in-browser, with Luhn/Verhoeff checks; no dependencies, CSP blocks network calls.
+- Tested with 234 unit tests (~97% line coverage) and 41 end-to-end checks in headless Chrome.
 
-## ACHIEVEMENTS
+[Live demo](https://prajapatipratik547-ui.github.io/gupt-pii-sanitizer/) · [Repository](https://github.com/prajapatipratik547-ui/gupt-pii-sanitizer)
 
-<div align="center">
+</details>
 
-| Recognition                | Details                                                     |
-| -------------------------- | ----------------------------------------------------------- |
-| GDG Cloud Mumbai Hackathon | Participated in Build and Grow AI Hackathon 2.0             |
-| AI Project Development     | Built Gemini-powered Election Assistant                     |
-| Hackathon Development      | Contributed to JalDhristi environmental technology platform |
-| Academic Performance       | Current CGPA: 8.36                                          |
+## Engineering quality
 
-</div>
+<img src="assets/quality.svg" width="100%" alt="Automated tests per project: Gupt 234 unit and 41 end-to-end, Satark AI 208, ResearchLens AI 158, HawaSaathi 83 end-to-end checks, Robotics Hybrid RAG 24"/>
 
----
+## Tech stack
 
-## CERTIFICATIONS
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,ts,js,bash,pytorch,tensorflow,sklearn,opencv,react,nodejs,express,fastapi&perline=12" alt="Python, TypeScript, JavaScript, Bash, PyTorch, TensorFlow, scikit-learn, OpenCV, React, Node.js, Express, FastAPI"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,docker,kubernetes,aws,vercel,githubactions,git,github,vscode&perline=12" alt="PostgreSQL, MongoDB, Redis, Supabase, Docker, Kubernetes, AWS, Vercel, GitHub Actions, Git, GitHub, VS Code"/>
+</p>
 
-### Google
+| Area | Skills |
+| :-- | :-- |
+| **Languages** | Python, SQL, TypeScript, JavaScript, Bash |
+| **Generative AI & LLMs** | LLMs, RAG, Hybrid Search (Dense + BM25), Reranking, Embeddings, Semantic Search, Prompt Engineering, AI Agents, Tool Calling, Structured Outputs, LLM Evaluation (ragas, LLM-as-Judge), Hallucination Mitigation, Prompt-Injection Defense |
+| **Machine Learning & Data Science** | Machine Learning, Deep Learning, NLP, Computer Vision, Transformers, Data Preprocessing, Feature Engineering, Model Evaluation, Statistical Analysis, Retrieval Metrics (Hit@k, MRR) |
+| **Frameworks & Libraries** | PyTorch, TensorFlow, Scikit-learn, XGBoost, Hugging Face Transformers, Sentence Transformers, FastEmbed, LangChain, LangGraph, OpenCV, NumPy, Pandas, Streamlit, React |
+| **Databases & Vector Stores** | PostgreSQL, MongoDB, Supabase, Redis, Qdrant, FAISS |
+| **MLOps, Backend & Deployment** | Docker, Docker Compose, Kubernetes, MLflow, Experiment Tracking, Model Serving, CI/CD, GitHub Actions, FastAPI, Node.js, Express, REST APIs, Pydantic, Zod, pytest, Vitest, End-to-End Testing |
+| **Cloud & Tools** | AWS, Vercel, Render, Google Gemini API, Groq API, Telegram Bot API, Git, GitHub, Jupyter Notebook, VS Code |
 
-<img src="https://img.shields.io/badge/Google-Introduction%20to%20Generative%20AI%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+## Education
 
-**Introduction to Generative AI Studio** — December 2025
+**NIAT – NxtWave Institute of Advanced Technologies**<br/>
+B.Tech, Computer Science & Engineering (AI/DS & ML) · CGPA **8.36/10** · 2025–2029
 
----
+## Hackathons & Achievements
 
-### Databricks
+- **Participant:** Kharagpur Data Science Hackathon (KDSH) 2026, IIT Kharagpur · Build and Grow AI Hackathon 2.0, GDG Cloud Mumbai
+- **PromptWars (GDG) and Code for a Billion 2026:** built and shipped Satark AI, Gupt and HawaSaathi
+- **Prompt Wars × ADYPU:** shipped a working project in a 4-hour build; appreciation certificate, PromptWars Virtual Challenge 2
 
-<img src="https://img.shields.io/badge/Databricks-SQL%20Analytics%20%26%20BI-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+## Certifications
 
-**Get Started with SQL Analytics and BI on Databricks** — December 2025
+| Certification | Issuer | Date |
+| :-- | :-- | :-- |
+| Get Started with SQL Analytics and BI on Databricks | Databricks | Dec 2025 |
+| Introduction to Generative AI Studio | Google | Dec 2025 |
+| Introduction to Prompt Engineering with GitHub Copilot | Microsoft / GitHub | Dec 2025 |
 
----
+## Contributions
 
-### Microsoft / GitHub
-
-<img src="https://img.shields.io/badge/Microsoft%20%2F%20GitHub-Prompt%20Engineering-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-**Introduction to Prompt Engineering with GitHub Copilot** — December 2025
-
----
-
-### GDG Cloud Mumbai
-
-<img src="https://img.shields.io/badge/GDG%20Cloud%20Mumbai-Build%20%26%20Grow%20AI%20Hackathon%202.0-7C3AED?style=for-the-badge&logo=google&logoColor=white"/>
-
-**Build and Grow AI Hackathon 2.0** — Certificate of Participation
-**Team:** BatchCode 101
-
----
-
-## CODING PROFILES
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LeetCode-Profile%20Coming%20Soon-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile%20Coming%20Soon-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-<img src="https://img.shields.io/badge/HackerRank-Profile%20Coming%20Soon-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
-<img src="https://img.shields.io/badge/CodeChef-Profile%20Coming%20Soon-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-
-</div>
-
----
-
-
-
-
-
-## CONTRIBUTION ACTIVITY
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prajapatipratik547-ui/prajapatipratik547-ui/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prajapatipratik547-ui/prajapatipratik547-ui/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/prajapatipratik547-ui/prajapatipratik547-ui/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution graph being eaten by a snake"/>
+</picture>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prajapatipratik547-ui&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true" width="100%"/>
-
-</div>
-
-
-<div align="center">
-
-<h2>🐍 CONTRIBUTION SNAKE GAME 🐍</h2>
-
-<img src="https://raw.githubusercontent.com/prajapatipratik547-ui/prajapatipratik547-ui/output/github-contribution-grid-snake.svg" width="100%">
-
-<p><b>Every contribution feeds the snake 🐍</b></p>
-
-</div>
-
-
-
-## CURRENT FOCUS
-
-```yaml
-Learning:
-  - Data Structures & Algorithms
-  - Machine Learning
-  - Deep Learning
-  - Generative AI
-  - LLMs
-  - RAG
-  - AI Agents
-
-Building:
-  - AI-powered applications
-  - Gemini-powered products
-  - Developer productivity tools
-  - Automation workflows
-  - Machine learning projects
-
-Exploring:
-  - Advanced LLM architectures
-  - Agentic AI
-  - Retrieval-Augmented Generation
-  - AI engineering
-  - MLOps fundamentals
-
-Open To:
-  - AI/ML internships
-  - Hackathons
-  - AI collaborations
-  - Open-source contributions
-  - Research opportunities
-```
-
----
-
-## CONNECT
-
-<div align="center">
-
-<a href="mailto:prajapatipratik547@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-prajapatipratik547%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/pratik-prajapati-60a253371/">
-<img src="https://img.shields.io/badge/LinkedIn-Pratik%20Prajapati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/prajapatipratik547-ui">
-<img src="https://img.shields.io/badge/GitHub-prajapatipratik547--ui-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### "Build with purpose. Learn relentlessly. Engineer for impact."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:4c1d95&height=120&section=footer" width="100%"/>
+**Open to AI/ML Engineer, Forward Deployed Engineer and Data Science internships.**<br/>
+The quickest way to reach me is [email](mailto:prajapatipratik547@gmail.com) or [LinkedIn](https://www.linkedin.com/in/pratikprajapati-ai).
 
 </div>

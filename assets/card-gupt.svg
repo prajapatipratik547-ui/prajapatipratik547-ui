@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="280" viewBox="0 0 590 280" role="img" aria-label="Gupt: Redacts Aadhaar, PAN, cards, phones, emails, IPs and API keys fully in the browser. Nothing leaves. ~97% line coverage 234 unit + 41 e2e tests">
+<title>Gupt: Redacts Aadhaar, PAN, cards, phones, emails, IPs and API keys fully in the browser. Nothing leaves. ~97% line coverage 234 unit + 41 e2e tests</title>
+<style>
+.s{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',Menlo,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes sweep{from{transform:translateX(-40%)}to{transform:translateX(140%)}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes pulse{0%{r:4;opacity:.9}100%{r:13;opacity:0}}
+.pulse{animation:pulse 1.8s ease-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.up{animation:up .8s ease-out both}
+</style>
+<defs><pattern id="cardguptg" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1E2A4A" stroke-width="1" opacity=".5"/></pattern><radialGradient id="cardguptr" cx="100%" cy="0%" r="75%"><stop offset="0" stop-color="#FB7185" stop-opacity=".18"/><stop offset="1" stop-color="#FB7185" stop-opacity="0"/></radialGradient><clipPath id="cardguptc"><rect width="590" height="280" rx="18"/></clipPath></defs><rect x=".5" y=".5" width="589" height="279" rx="18" fill="#0B1020"/><rect width="590" height="280" rx="18" fill="url(#cardguptr)"/><rect x=".5" y=".5" width="589" height="279" rx="18" fill="none" stroke="#1E2A4A"/>
+<defs><linearGradient id="cardgupts" x1="0" x2="1"><stop offset="0" stop-color="#FB7185" stop-opacity="0"/><stop offset=".5" stop-color="#FB7185"/><stop offset="1" stop-color="#FB7185" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#cardguptc)"><rect class="sweep" x="0" y="0" width="266" height="3" fill="url(#cardgupts)"/></g>
+<text x="28" y="44" class="m" font-size="13" font-weight="700" fill="#FB7185" text-anchor="start" letter-spacing="1.5">PROMPTWARS × NIAT PUNE</text>
+<text x="562" y="44" class="m" font-size="13" font-weight="700" fill="#34D399" text-anchor="end" >LIVE</text>
+<circle cx="519" cy="39" r="4" fill="#34D399"/>
+<circle class="pulse" cx="519" cy="39" r="4" fill="none" stroke="#34D399" stroke-width="2"/>
+<g class="up" style="animation-delay:.1s"><text x="28" y="90" class="s" font-size="28" font-weight="800" fill="#E6EDF3" text-anchor="start" >Gupt</text></g>
+<text x="28" y="124" class="s" font-size="16" font-weight="400" fill="#9AA8C2" text-anchor="start" >Redacts Aadhaar, PAN, cards, phones, emails, IPs</text>
+<text x="28" y="148" class="s" font-size="16" font-weight="400" fill="#9AA8C2" text-anchor="start" >and API keys fully in the browser. Nothing leaves.</text>
+<g class="up" style="animation-delay:.3s"><text x="28" y="212" class="s" font-size="44" font-weight="800" fill="#FB7185" text-anchor="start" >~97%</text><text x="165.68" y="190" class="m" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="start" >line coverage</text><text x="165.68" y="210" class="m" font-size="14" font-weight="400" fill="#9AA8C2" text-anchor="start" >234 unit + 41 e2e tests</text></g>
+<rect x="28.0" y="236" width="98.0" height="26" rx="13.0" fill="#FB7185" fill-opacity=".08" stroke="#FB7185" stroke-opacity=".45"/><text x="77.0" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >TypeScript</text><rect x="134.0" y="236" width="51.2" height="26" rx="13.0" fill="#FB7185" fill-opacity=".08" stroke="#FB7185" stroke-opacity=".45"/><text x="159.6" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >Vite</text><rect x="193.2" y="236" width="105.8" height="26" rx="13.0" fill="#FB7185" fill-opacity=".08" stroke="#FB7185" stroke-opacity=".45"/><text x="246.1" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >Web Workers</text><rect x="307.0" y="236" width="66.8" height="26" rx="13.0" fill="#FB7185" fill-opacity=".08" stroke="#FB7185" stroke-opacity=".45"/><text x="340.4" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >Vitest</text><rect x="381.8" y="236" width="129.2" height="26" rx="13.0" fill="#FB7185" fill-opacity=".08" stroke="#FB7185" stroke-opacity=".45"/><text x="446.4" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >0 dependencies</text>
+</svg>

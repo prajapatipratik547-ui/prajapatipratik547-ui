@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="280" viewBox="0 0 590 280" role="img" aria-label="ResearchLens AI: Answers strictly from uploaded PDF, DOCX and TXT files, citing the exact file and page. 158 Vitest tests covering the REST API">
+<title>ResearchLens AI: Answers strictly from uploaded PDF, DOCX and TXT files, citing the exact file and page. 158 Vitest tests covering the REST API</title>
+<style>
+.s{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',Menlo,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes sweep{from{transform:translateX(-40%)}to{transform:translateX(140%)}}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes pulse{0%{r:4;opacity:.9}100%{r:13;opacity:0}}
+.pulse{animation:pulse 1.8s ease-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.up{animation:up .8s ease-out both}
+</style>
+<defs><pattern id="cardresearchlensg" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1E2A4A" stroke-width="1" opacity=".5"/></pattern><radialGradient id="cardresearchlensr" cx="100%" cy="0%" r="75%"><stop offset="0" stop-color="#A78BFA" stop-opacity=".18"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient><clipPath id="cardresearchlensc"><rect width="590" height="280" rx="18"/></clipPath></defs><rect x=".5" y=".5" width="589" height="279" rx="18" fill="#0B1020"/><rect width="590" height="280" rx="18" fill="url(#cardresearchlensr)"/><rect x=".5" y=".5" width="589" height="279" rx="18" fill="none" stroke="#1E2A4A"/>
+<defs><linearGradient id="cardresearchlenss" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient></defs><g clip-path="url(#cardresearchlensc)"><rect class="sweep" x="0" y="0" width="266" height="3" fill="url(#cardresearchlenss)"/></g>
+<text x="28" y="44" class="m" font-size="13" font-weight="700" fill="#A78BFA" text-anchor="start" letter-spacing="1.5">MULTI-DOCUMENT RAG PLATFORM</text>
+<text x="562" y="44" class="m" font-size="13" font-weight="700" fill="#34D399" text-anchor="end" >LIVE</text>
+<circle cx="519" cy="39" r="4" fill="#34D399"/>
+<circle class="pulse" cx="519" cy="39" r="4" fill="none" stroke="#34D399" stroke-width="2"/>
+<g class="up" style="animation-delay:.1s"><text x="28" y="90" class="s" font-size="28" font-weight="800" fill="#E6EDF3" text-anchor="start" >ResearchLens AI</text></g>
+<text x="28" y="124" class="s" font-size="16" font-weight="400" fill="#9AA8C2" text-anchor="start" >Answers strictly from uploaded PDF, DOCX and TXT</text>
+<text x="28" y="148" class="s" font-size="16" font-weight="400" fill="#9AA8C2" text-anchor="start" >files, citing the exact file and page.</text>
+<g class="up" style="animation-delay:.3s"><text x="28" y="212" class="s" font-size="44" font-weight="800" fill="#A78BFA" text-anchor="start" >158</text><text x="135.76" y="190" class="m" font-size="14" font-weight="600" fill="#E6EDF3" text-anchor="start" >Vitest tests</text><text x="135.76" y="210" class="m" font-size="14" font-weight="400" fill="#9AA8C2" text-anchor="start" >covering the REST API</text></g>
+<rect x="28.0" y="236" width="66.8" height="26" rx="13.0" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".45"/><text x="61.4" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >Gemini</text><rect x="102.8" y="236" width="51.2" height="26" rx="13.0" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".45"/><text x="128.4" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >BM25</text><rect x="162.0" y="236" width="74.6" height="26" rx="13.0" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".45"/><text x="199.3" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >Node.js</text><rect x="244.6" y="236" width="59.0" height="26" rx="13.0" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".45"/><text x="274.1" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >React</text><rect x="311.6" y="236" width="98.0" height="26" rx="13.0" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".45"/><text x="360.6" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >TypeScript</text><rect x="417.6" y="236" width="74.6" height="26" rx="13.0" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".45"/><text x="454.9" y="252" class="m" font-size="13" font-weight="500" fill="#E6EDF3" text-anchor="middle" >MongoDB</text>
+</svg>
